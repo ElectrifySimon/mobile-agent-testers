@@ -6,37 +6,36 @@ site is already open.
 
 The site is **DashElectrify**, a COP31 dashboard: "the 35-by-35 pledge in numbers".
 It shows which countries signed the 35-by-35 global electrification pledge and
-what their economies, electricity access and renewables look like. Tabs across
-the top: Country, Signed, Economics, Electricity access, Renewables, National
-Plans, WETO pathways, Table, Download data. There is a country selector, KPI
-tiles, charts, a world map and a data table.
+what their economies, electricity access and renewables look like. The layout is
+new: the tab row sits at the top of the page and stays there while you scroll.
+Tabs: Table, Country, Economics, Electricity access, Renewables, WETO pathways,
+National Plans. Table is the default view and carries the KPI tiles, the world map
+and the country table. The download button is the round blue icon at the right of
+the tab row.
 
 ## First step: the passphrase gate
-The page opens on a Staticrypt password screen ("Passphrase required"). Type
-`electrify` into the password field and press "Open". If the screen does not
-advance, reload once and try again, then report it as a blocker with the
-screenshot number.
+The page opens on a passphrase screen ("Passphrase required"). Type `electrify`
+and press Enter or "Open". If it does not advance, reload once and try again,
+then report it as a blocker with the screenshot number.
 
-## What to check (this site has no sign-up: adapt)
-1. The gate itself: does the password field work on this phone, is the keyboard
-   covering the button, does the page look broken before unlocking.
-2. The main dashboard as this persona: is the headline number readable, is the
-   first screen useful without scrolling, does anything overflow the width.
-3. Every tab, in order: Country, Signed, Economics, Electricity access,
-   Renewables, National Plans, WETO pathways, Table, Download data. One
-   screenshot after each tap. Record what is cut, overlapped, unreadable or
-   inert at this width.
-4. The country selector: pick two countries with long names, check the label
-   truncation and whether the charts update.
-5. Charts and the map on this phone: axis labels, legend, tooltips on tap,
-   map controls, anything drawn under the home bar or off-screen.
-6. The table: horizontal overflow, sticky headers, whether a row can be read.
-7. Locale: the site is English only. Note anything that breaks at this locale
-   (number separators, dates, currency) but do not file "not translated" as a
-   bug.
-8. Persona settings that apply: dark mode (amelie), reduced motion (lena),
-   increased contrast (arjun), small screen (tom). Report each problem once,
-   with the screens where you saw it.
+## What to check
+1. The gate itself: does the field work on this phone, is the keyboard covering
+   the button, does the page look broken before unlocking.
+2. The first screen after unlocking: is the tab row visible without scrolling, is
+   the headline number readable, does the page fit the width.
+3. Every tab, one screenshot after each tap. Record anything cut, overlapped,
+   unreadable or inert at this width. Check that the tab row stays put while you
+   scroll and that no tab label is sliced.
+4. The country table: can you read the first columns, can you reach the last one
+   (swipe sideways), does the header row stay above the data when you scroll down,
+   is the country name column still labelled.
+5. The world map: does it fill its card or sit in a letterbox, do the filter
+   buttons work, is the legend readable and outside the map.
+6. The download icon: does it produce a file or a visible confirmation.
+7. Theme: the page should match the phone (dark phone, dark page). Report a
+   mismatch with the screenshot.
+8. Locale: the site is English only. Note anything that breaks at this locale
+   (number separators, currency) but do not file "not translated" as a bug.
 
 ## Rules
 - Take a screenshot after EVERY action and look at it before the next one.
