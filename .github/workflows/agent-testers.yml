@@ -488,7 +488,9 @@ jobs:
   web:
     needs: plan
     if: needs.plan.outputs.web != '[]'
-    runs-on: ubuntu-latest
+    # Playwright 1.58.0 ships no dependency set for ubuntu26.04, which
+    # ubuntu-latest now resolves to: pin the runner the browser install supports.
+    runs-on: ubuntu-24.04
     timeout-minutes: 120
     strategy:
       fail-fast: false
