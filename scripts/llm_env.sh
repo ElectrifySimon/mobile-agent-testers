@@ -24,6 +24,12 @@ if [ -n "${LLM_BASE_URL:-}" ]; then
     export "$v=$MODEL"
   done
   export CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1 API_TIMEOUT_MS="${API_TIMEOUT_MS:-600000}"
+  # OpenCode's Anthropic surface authenticates with x-api-key and routes on a
+  # session header; neither is something Claude Code adds on its own.
+  case "$LLM_BASE_URL" in
+    *opencode.ai*)
+      export ANTHROPIC_CUSTOM_HEADERS="$(printf 'x-opencode-session: %s\nx-api-key: %s' "$(openssl rand -hex 16)" "$LLM_API_KEY")" ;;
+  esac
   llm_host=${LLM_BASE_URL#*://}; llm_host=${llm_host%%/*}
   echo "Model $MODEL through ${llm_host##*@}"
 fi
